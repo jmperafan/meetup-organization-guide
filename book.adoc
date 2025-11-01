@@ -1,0 +1,66 @@
+= The Fine Art of Organizing Meetups
+Juan Manuel Perafan
+:doctype: book
+:author: Juan Manuel Perafan
+:first_name: Juan
+:toc: macro
+:toclevels: 2
+:sectnums!:
+:sectnumlevels: 2
+:icons: font
+:source-highlighter: rouge
+:imagesdir: images
+:pdf-theme: meetup-theme
+:pdf-themesdir: themes
+:pdf-fontsdir: themes
+
+//  INTRO
+// =================
+include::{docdir}/chapters/_intro/preface.adoc[]
+
+include::{docdir}/chapters/_intro/checklist.adoc[]
+
+toc::[]
+
+:sectnums:
+
+// CREATING A GROUP
+// =================
+include::{docdir}/chapters/creating-group/_section.adoc[]
+
+include::{docdir}/chapters/creating-group/identity.adoc[]
+
+include::{docdir}/chapters/creating-group/account.adoc[]
+
+// BEFORE THE MEETUP
+// =================
+include::{docdir}/chapters/before-meetup/_section.adoc[]
+
+include::{docdir}/chapters/before-meetup/sponsors.adoc[]
+
+include::{docdir}/chapters/before-meetup/venue.adoc[]
+
+include::{docdir}/chapters/before-meetup/speakers.adoc[]
+
+include::{docdir}/chapters/before-meetup/marketing.adoc[]
+
+// THE WEEK BEFORE
+// =================
+include::{docdir}/chapters/week-before/_section.adoc[]
+
+include::{docdir}/chapters/week-before/confirmations.adoc[]
+
+include::{docdir}/chapters/week-before/attendees.adoc[]
+
+// DURING THE MEETUP
+// =================
+include::{docdir}/chapters/during-meetup/_section.adoc[]
+
+include::{docdir}/chapters/during-meetup/guests.adoc[]
+
+include::{docdir}/chapters/during-meetup/roles.adoc[]
+
+include::{docdir}/chapters/during-meetup/hosting.adoc[]
+
+[index]
+== Index

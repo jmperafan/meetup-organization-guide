@@ -1,0 +1,46 @@
+=== Sponsors
+
+Finding sponsorship is typically the first step in organizing a meetup. While free meetups are possible, most cost between *€200-€3,000*.
+
+==== How to Convince Sponsors
+
+Organizations to approach for sponsorship include:
+
+* Technology vendors (Databricks, Snowflake)
+* Large corporations
+* Universities
+* Tech bootcamp providers
+
+Most organizations are willing to sponsor, especially established meetups. However, sponsors may expect returns such as:
+
+* Speaker slots
+* Banners and promotional materials
+* Approval over certain topics
+
+==== Common Cost Breakdown
+
+*Venue*
+
+Most companies offer free office space. Commercial venue rentals in cities like Amsterdam average *€80-€300 per hour* for groups up to 50 people.
+
+*Equipment*
+
+Venues typically provide:
+
+* Projectors
+* Cables
+* Cameras
+* Microphones
+
+[TIP]
+====
+Organizers should bring laptops and adapters (HDMI cables especially).
+====
+
+*Food & Drinks*
+
+Expected by most attendees. Budget approximately *€7-€15 per person* for pizza and beverages, though restaurant pricing increases costs significantly. Quality beverages matter for networking.
+
+*Hospitality*
+
+Coordination, service, and event recording may require paid staff at *€50+ per hour* if volunteers unavailable.

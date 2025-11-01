@@ -1,0 +1,52 @@
+=== Speakers
+
+Finding and organizing speakers is the third critical step in planning a meetup. The guide addresses common concerns about reaching out to speakers and provides practical strategies.
+
+==== Where to Find Speakers
+
+Start with your personal network:
+
+* Senior colleagues
+* Former coworkers
+* Professional consultants you've worked with
+
+Additionally, identify individuals who have spoken at other meetups, as they're more likely to accept invitations.
+
+[TIP]
+====
+Don't hesitate to contact strangers on LinkedIn with transparent, genuine outreach that avoids appearing like recruitment or sales pitches.
+====
+
+==== Who Makes a Good Speaker
+
+*Anyone can speak at a meetup.* The typical approach combines:
+
+* Experienced speakers who draw larger audiences
+* Novice speakers who are easier to recruit
+
+A common format features one advanced presentation and one beginner-friendly talk.
+
+==== Sample Outreach Message
+
+When contacting potential speakers, your message should include:
+
+* Mention of mutual connections
+* Explanation of your meetup's purpose
+* Information about current speakers
+* Request for either their participation or recommendations of others
+
+==== Optimal Speaker Count
+
+[cols="1,3"]
+|===
+|Number of Speakers |Notes
+
+|2 speakers
+|Ideal, with a break between presentations
+
+|3 speakers
+|Works but becomes logistically challenging
+
+|1 speaker
+|Only works with particularly renowned individuals who independently attract attendance
+|===

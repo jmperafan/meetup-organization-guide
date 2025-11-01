@@ -1,0 +1,19 @@
+=== Meetup Account
+
+==== Get a Premium Meetup Account
+
+A premium account on Meetup.com requires a monthly subscription fee. Organizations need one premium account to create and manage groups and events.
+
+[TIP]
+====
+The cost can potentially be covered by your organization's marketing department.
+====
+
+==== Claim the Name on Meetup
+
+The initial name chosen becomes the group's *permanent URL*, though the display name can be changed anytime later.
+
+Selecting an appropriate name is strategically important because it:
+
+* Improves how easily people find your group through search
+* Provides a professional web address for your organization

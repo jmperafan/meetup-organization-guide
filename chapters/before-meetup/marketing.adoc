@@ -1,0 +1,36 @@
+=== Marketing
+
+This section provides guidance on marketing strategies for meetup events.
+
+==== Organic
+
+The initial meetups are challenging to fill, but attendance becomes easier as momentum builds.
+
+==== Paid Ads
+
+[WARNING]
+====
+Paid advertising may undermine the authentic, grassroots nature of meetups. They're recommended as a last resort rather than primary strategy.
+====
+
+==== Word of Mouth
+
+Reach out personally to:
+
+* Colleagues
+* Current clients
+* Former clients
+* LinkedIn/Slack connections
+
+Personal outreach proves highly effective.
+
+==== Reach Out Personally
+
+[IMPORTANT]
+====
+*Direct messages addressing people individually work better than mass messages* because personal contact makes attendees feel their participation matters.
+====
+
+==== Ask Speakers to Invite Somebody
+
+All speakers and co-organizers should be encouraged to personally invite attendees, as most speakers have vested interest in filling the room.

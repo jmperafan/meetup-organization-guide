@@ -1,0 +1,40 @@
+=== Identity
+
+==== Decide the Topic
+
+When establishing a meetup, choose between *general topics* (broader audience appeal) or *specific ones* (more engaged members).
+
+[cols="1,1"]
+|===
+|General Topics |Specific Topics
+
+|Broader audience appeal
+|More engaged members
+
+|Example: "Data Engineer" meetup
+|Example: "Airflow User Group"
+
+|Wider reach
+|Passionate participants
+|===
+
+[TIP]
+====
+*Strategic Approach*: Consider uniting existing communities. For example, the Data Visualization Meetup succeeded by inviting both the Data Science and BI communities.
+====
+
+==== Vision of the Meetup
+
+Before launching, establish your meetup's core principles and operational style. Consider these foundational questions:
+
+* Lean or meticulously organized structure?
+* Topic restrictions or open speaking?
+* Commitment to diversity and inclusion?
+* Policy on sales pitches or recruitment from speakers?
+* Signature food or refreshments?
+* Beginner-friendly or experienced-focused audience?
+
+[IMPORTANT]
+====
+These decisions shape your meetup's identity and culture.
+====

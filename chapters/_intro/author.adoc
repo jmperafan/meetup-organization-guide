@@ -1,0 +1,25 @@
+[colophon]
+== About the Author
+
+*Juan Manuel Perafan* is an Analytics Engineer consultant with 9 years of experience working with data. His focus areas include both human and technical challenges of establishing data-driven organizations.
+
+*Contact Information:*
+
+* Website: https://www.juanalytics.com
+* LinkedIn: https://www.linkedin.com/in/jmperafan/
+* YouTube: https://www.youtube.com/juanalytics
+
+*Current Meetups Organized:*
+
+* Netherlands dbt Meetup
+
+*Previously Organized Meetups:*
+
+* Analytics Engineering Meetup
+* Netherlands Data Visualization Meetup
+* Amsterdam Advanced Toastmasters Club
+
+[TIP]
+====
+The author welcomes speaking opportunities at other meetups. Feel free to reach out!
+====

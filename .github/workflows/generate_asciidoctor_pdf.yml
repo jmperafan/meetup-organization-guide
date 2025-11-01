@@ -1,0 +1,34 @@
+name: Generate Asciidoctor PDF
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Generate book
+        uses: docker://asciidoctor/docker-asciidoctor
+        with:
+          args: asciidoctor-pdf book.adoc -o output/book.pdf
+
+      - name: Commit and push PDFs to repository
+        run: |
+          git config user.name "GitHub Actions Bot"
+          git config user.email "actions@github.com"
+          git add output/book.pdf
+          git commit -m "Add generated PDFs" || echo "No changes to commit"
+          git push
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

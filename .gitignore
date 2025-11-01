@@ -1,0 +1,62 @@
+# AsciiDoc output formats
+*.html
+*.pdf
+*.epub
+*.mobi
+*.docx
+*.xml
+
+# Output directory
+output/
+build/
+dist/
+
+# AsciiDoc temporary files
+*.tmp
+*.bak
+*~
+.~lock.*
+
+# Editor backup files
+*.swp
+*.swo
+*~
+.DS_Store
+
+# IDE and editor directories
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# Claude AI assistant
+.claude/
+
+# Node modules (if using any JS tooling)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python (if using any Python tooling)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Ruby (if using Asciidoctor with Ruby)
+.bundle/
+vendor/bundle/
+
+# Logs
+*.log
+logs/
+
+# OS generated files
+Thumbs.db
+.Spotlight-V100
+.Trashes

@@ -1,0 +1,48 @@
+=== Supporting Roles
+
+Co-organizers should be assigned specific roles at the beginning of the meetup. The structure varies depending on the occasion, but several common roles are recommended:
+
+==== Hospitality
+
+One or two people:
+
+* Serve refreshments (coffee, pizza, beer, etc.)
+* Handle venue cleanup after the event concludes
+
+==== Tech Support
+
+A designated colleague manages all technical aspects:
+
+* Operating presentation equipment
+* Recording the event
+* Setting up audio equipment
+* Assisting speakers with technical needs
+
+==== Sign Up
+
+One to two colleagues:
+
+* Welcome guests at the entrance
+* Facilitate attendee registration
+
+==== Timer
+
+A person positioned where speakers can see them helps manage talk duration.
+
+[TIP]
+====
+Visual prompts like a little sign saying "5 mins left" work better than verbal interruptions.
+====
+
+==== Brief the Speakers
+
+One person engages with presenters beforehand by:
+
+* Showing them the venue
+* Offering beverages
+* Asking about their needs (water during presentation, table for laptop, etc.)
+
+[TIP]
+====
+Ask speakers their preferred pronunciation and name preference.
+====

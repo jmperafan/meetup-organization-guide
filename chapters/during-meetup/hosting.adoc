@@ -1,0 +1,61 @@
+=== Be the Host
+
+The host is central to meetup quality but should limit speaking time to *under 3 minutes per segment*, maintaining *less than 10 minutes total per hour*.
+
+==== Discuss Logistics
+
+Address practical matters:
+
+* Silencing phones
+* Explaining the agenda
+* Fire safety protocols
+* Facility locations
+
+[NOTE]
+====
+Exercise judgment to avoid over-announcing.
+====
+
+==== Explain Group Vision
+
+Briefly articulate the meetup's purpose.
+
+.Example
+****
+Creating "a space for multidisciplinary communities to discuss data visualization" beyond single-tool meetups.
+****
+
+==== Engage Your Audience
+
+Use hand-raise questions to understand attendees:
+
+* Attendance at previous events
+* Familiarity with discussed topics or tools
+* Professional backgrounds (engineer, designer, etc.)
+* Tool experience and duration of use
+
+==== Introduce Speakers Effectively
+
+Coordinate with speakers beforehand about how they prefer introduction. Include:
+
+* Name pronunciation
+* Title
+* Workplace (if desired)
+* Accomplishments
+* Talk title
+
+[CAUTION]
+====
+Avoid spoiling content. Cover the awkward parts speakers wouldn't say themselves.
+====
+
+==== Encourage Networking
+
+Thank participants and invite them to stay for refreshments where "the best conversations happen."
+
+Consider using conversation prompts on table cards (e.g., grouping by technology interest).
+
+[NOTE]
+====
+Often minimal prompting is necessary as attendees naturally find peers.
+====

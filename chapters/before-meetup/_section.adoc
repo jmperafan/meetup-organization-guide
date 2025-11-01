@@ -1,0 +1,15 @@
+== Before The Meetup
+
+The guide outlines essential preparation steps for organizing a meetup event. Organizers should focus on 4 components:
+
+. *Finding sponsors* - securing financial or venue support
+. *Finding a venue* - locating an appropriate event space
+. *Finding speakers* - recruiting presenters for the meetup
+. *Marketing your event* - promoting attendance
+
+[NOTE]
+====
+Many organizers benefit from company support. Hopefully you work for a company willing to sponsor and host your Meetups. When this advantage exists, the organizational burden is reduced, requiring primarily promotional efforts and speaker recruitment.
+====
+
+The resource also addresses independent organizers, covering scenarios like language exchange, expat drinks, or larger events such as conferences.

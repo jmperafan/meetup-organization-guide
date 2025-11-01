@@ -1,0 +1,360 @@
+extends: default
+font:
+  catalog:
+    # Custom Roboto fonts - relative to theme file
+    Roboto:
+      normal: fonts/Roboto-Regular.ttf
+      italic: fonts/Roboto-Italic.ttf
+      bold: fonts/Roboto-Bold.ttf
+      bold_italic: fonts/Roboto-BoldItalic.ttf
+    Roboto Slab:
+      normal: fonts/RobotoSlab-Regular.ttf
+      bold: fonts/RobotoSlab-Bold.ttf
+    Roboto Mono:
+      normal: fonts/RobotoMono-Regular.ttf
+      italic: fonts/RobotoMono-Italic.ttf
+      bold: fonts/RobotoMono-Bold.ttf
+      bold_italic: fonts/RobotoMono-BoldItalic.ttf
+  fallbacks:
+    - Roboto
+
+page:
+  background_color: ffffff
+  layout: portrait
+  margin: [0.85in, 1.1in, 0.85in, 1.1in]
+  size: Letter
+
+base:
+  align: left
+  font_color: 2d3748
+  font_family: Roboto
+  font_size: 12
+  line_height_length: 22
+  line_height: $base_line_height_length / $base_font_size
+  font_size_large: round($base_font_size * 1.3)
+  font_size_small: round($base_font_size * 0.9)
+  font_size_min: $base_font_size * 0.75
+  font_style: normal
+  border_color: e2e8f0
+  border_radius: 3
+  border_width: 0.5
+
+vertical_rhythm: $base_line_height_length
+horizontal_rhythm: $base_line_height_length
+
+# Meetup brand-inspired colors
+role:
+  meetup-red:
+    font_color: ed1c40
+  meetup-teal:
+    font_color: 00a2b3
+  accent:
+    font_color: 5850ec
+
+link:
+  font_color: 5850ec
+  text_decoration: none
+  font_style: normal
+
+# Inline code
+codespan:
+  font_color: 8b5cf6
+  font_family: Roboto Mono
+  font_size: 0.95em
+  background_color: f7fafc
+  border_radius: 3
+  border_color: e2e8f0
+  border_width: 0.5
+  border_offset: 1.5
+
+# Headings with generous spacing
+heading:
+  align: left
+  font_color: 1a202c
+  font_family: Roboto Slab
+  font_style: bold
+  h1_font_size: floor($base_font_size * 3.0)
+  h2_font_size: floor($base_font_size * 2.4)
+  h3_font_size: round($base_font_size * 1.8)
+  h4_font_size: round($base_font_size * 1.4)
+  h5_font_size: round($base_font_size * 1.1)
+  h6_font_size: $base_font_size
+  line_height: 1.3
+  margin_top: $vertical_rhythm * 1.2
+  margin_bottom: $vertical_rhythm * 0.6
+  h1:
+    margin_top: $vertical_rhythm * 1.5
+    margin_bottom: $vertical_rhythm * 0.8
+  h2:
+    margin_top: $vertical_rhythm * 1.3
+    margin_bottom: $vertical_rhythm * 0.7
+  h3:
+    margin_top: $vertical_rhythm * 1.1
+
+# Beautiful title page
+title_page:
+  align: center
+  logo:
+    top: 15%
+    align: center
+  title:
+    top: 40%
+    font_size: $heading_h1_font_size * 1.8
+    font_color: 1a202c
+    font_family: Roboto Slab
+    font_style: bold
+    line_height: 1.1
+  subtitle:
+    font_size: $heading_h3_font_size
+    font_style: normal
+    font_color: 4a5568
+    line_height: 1.4
+  authors:
+    margin_top: $base_font_size * 2.5
+    font_size: $base_font_size_large
+    font_color: 5850ec
+    font_family: Roboto
+  revision:
+    margin_top: $base_font_size * 1.5
+    font_color: 718096
+
+# Generous block spacing
+block:
+  margin_top: $vertical_rhythm * 0.3
+  margin_bottom: $vertical_rhythm * 0.8
+
+caption:
+  align: left
+  font_size: $base_font_size * 0.9
+  font_style: italic
+  font_color: 718096
+  margin_inside: $vertical_rhythm / 3
+  margin_outside: 0
+
+lead:
+  font_size: $base_font_size_large
+  line_height: 1.6
+  font_color: 4a5568
+
+abstract:
+  font_color: 4a5568
+  font_size: $lead_font_size
+  line_height: $lead_line_height
+  font_style: normal
+  first_line_font_style: normal
+  padding: [$vertical_rhythm, $horizontal_rhythm * 1.5, $vertical_rhythm, $horizontal_rhythm * 1.5]
+  title:
+    align: center
+    font_color: $heading_font_color
+    font_family: $heading_font_family
+    font_size: $heading_h3_font_size
+    font_style: $heading_font_style
+
+# Admonition blocks with meetup-inspired styling
+admonition:
+  column_rule_color: $base_border_color
+  column_rule_width: 0
+  padding: [$vertical_rhythm * 0.8, $horizontal_rhythm * 1.2, $vertical_rhythm * 0.8, $horizontal_rhythm * 1.2]
+  border_radius: 6
+  border_width: 0
+  label:
+    text_transform: uppercase
+    font_style: bold
+    font_size: $base_font_size * 0.85
+    letter_spacing: 0.5
+  icon:
+    tip:
+      name: fa-lightbulb-o
+      stroke_color: f59e0b
+      size: 28
+    note:
+      name: fa-info-circle
+      stroke_color: 3b82f6
+      size: 28
+    important:
+      name: fa-exclamation-circle
+      stroke_color: 8b5cf6
+      size: 28
+    warning:
+      name: fa-exclamation-triangle
+      stroke_color: f97316
+      size: 28
+    caution:
+      name: fa-fire
+      stroke_color: ef4444
+      size: 28
+
+# Different background colors for each admonition type
+admonition-tip:
+  background_color: fef3c7
+  border_color: f59e0b
+  label:
+    font_color: 92400e
+
+admonition-note:
+  background_color: dbeafe
+  border_color: 3b82f6
+  label:
+    font_color: 1e3a8a
+
+admonition-important:
+  background_color: ede9fe
+  border_color: 8b5cf6
+  label:
+    font_color: 5b21b6
+
+admonition-warning:
+  background_color: fed7aa
+  border_color: f97316
+  label:
+    font_color: 9a3412
+
+admonition-caution:
+  background_color: fee2e2
+  border_color: ef4444
+  label:
+    font_color: 991b1b
+
+# Quote blocks
+quote:
+  font_color: 4a5568
+  font_size: $base_font_size_large
+  font_style: italic
+  line_height: 1.6
+  border_color: 5850ec
+  border_width: 4
+  border_left_width: 4
+  padding: [$vertical_rhythm * 0.5, $horizontal_rhythm * 1.5, $vertical_rhythm * 0.5, $horizontal_rhythm * 1.5]
+  cite_font_size: $base_font_size_small
+  cite_font_color: 718096
+  cite_font_style: normal
+
+# Code blocks with better spacing
+code:
+  font_color: 1a202c
+  font_family: Roboto Mono
+  font_size: $base_font_size * 0.9
+  padding: [$vertical_rhythm * 0.75, $horizontal_rhythm * 0.75, $vertical_rhythm * 0.75, $horizontal_rhythm * 0.75]
+  line_height: 1.5
+  background_color: f7fafc
+  border_color: e2e8f0
+  border_radius: 6
+  border_width: 1
+
+conum:
+  font_family: Roboto Mono
+  font_color: $codespan_font_color
+  font_size: $base_font_size * 0.9
+  line_height: 4 / 3
+
+example:
+  border_color: e2e8f0
+  border_radius: 6
+  border_width: 1
+  background_color: f7fafc
+  padding: [$vertical_rhythm * 0.8, $horizontal_rhythm * 1.2, $vertical_rhythm * 0.8, $horizontal_rhythm * 1.2]
+
+image:
+  align: left
+
+prose:
+  margin_top: $block_margin_top
+  margin_bottom: $block_margin_bottom * 0.5
+
+sidebar:
+  background_color: fef3c7
+  border_color: f59e0b
+  border_radius: 8
+  border_width: 2
+  padding: [$vertical_rhythm * 0.8, $vertical_rhythm * 1.2, $vertical_rhythm * 0.8, $vertical_rhythm * 1.2]
+  title:
+    align: left
+    font_color: 92400e
+    font_family: $heading_font_family
+    font_size: $heading_h4_font_size
+    font_style: $heading_font_style
+
+thematic_break:
+  border_color: e2e8f0
+  border_style: solid
+  border_width: 1
+  margin_top: $vertical_rhythm * 1.2
+  margin_bottom: $vertical_rhythm * 1.2
+
+description_list:
+  term_font_style: bold
+  term_font_color: 1a202c
+  term_spacing: $vertical_rhythm / 3
+  description_indent: $horizontal_rhythm * 1.5
+
+# Lists with better spacing
+list:
+  indent: $horizontal_rhythm * 1.2
+  item_spacing: $vertical_rhythm * 0.4
+  marker_font_color: 5850ec
+ulist:
+  marker_square_content: ''
+
+# Clean table design
+table:
+  background_color: ffffff
+  head_background_color: f7fafc
+  head_font_color: 1a202c
+  head_font_style: bold
+  head_font_family: Roboto Slab
+  body_background_color: ffffff
+  body_stripe_background_color: f7fafc
+  foot_background_color: f1f5f9
+  border_color: e2e8f0
+  border_width: 1
+  cell_padding: [8, 10, 8, 10]
+
+# Table of contents
+toc:
+  indent: $horizontal_rhythm
+  line_height: 1.6
+  dot_leader_color: cbd5e0
+  dot_leader_content: '. '
+  h1_font_color: 1a202c
+  h2_font_color: 2d3748
+  h3_font_color: 4a5568
+  h1_font_size: $base_font_size_large
+  h2_font_size: $base_font_size
+  h3_font_size: $base_font_size_small
+  h1_font_style: bold
+  h2_font_style: normal
+  h3_font_style: normal
+
+# Minimal footer
+footer:
+  font_size: $base_font_size_small
+  font_color: 718096
+  border_color: e2e8f0
+  border_width: 0.5
+  height: $base_line_height_length * 2.5
+  line_height: 1
+  padding: [$base_line_height_length / 2, 1, 0, 1]
+  vertical_align: top
+  recto:
+    right:
+      content: '{page-number}'
+  verso:
+    left:
+      content: $footer_recto_right_content
+
+# Clean header
+header:
+  font_size: $base_font_size_small
+  font_color: 718096
+  border_color: e2e8f0
+  border_width: 0.5
+  height: $base_line_height_length * 2.5
+  line_height: 1
+  padding: [$base_line_height_length / 2, 1, 0, 1]
+  vertical_align: bottom
+  recto:
+    right:
+      content: '{section-or-chapter-title}'
+  verso:
+    left:
+      content: $header_recto_right_content

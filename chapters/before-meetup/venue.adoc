@@ -1,0 +1,36 @@
+=== Venue
+
+==== Size
+
+Meetups typically draw *30-100 attendees*, with venues setting maximum capacity limits.
+
+==== Facilities
+
+Essential requirements include:
+
+* Adequate seating
+* Speaker area
+* Computer
+* Projector
+* Ideally a bar/social space
+
+[CAUTION]
+====
+Be cautious about venues requiring you to provide equipment like chairs and projectors.
+====
+
+==== Convenience
+
+Location matters significantly for attendance. Ideal venues are:
+
+* Accessible by both car and public transit
+* Proximity to train stations attracts participants from outside the immediate area
+
+==== Price
+
+Free venues are preferable but often constrain options. Hotels frequently host meetups for a fee.
+
+[WARNING]
+====
+Watch for hidden costs—venues may mandate catering purchases at premium rates or require you to supply equipment at your expense.
+====
