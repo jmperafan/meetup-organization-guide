@@ -1,15 +1,3 @@
-# AsciiDoc output formats
-*.html
-*.pdf
-*.epub
-*.mobi
-*.docx
-*.xml
-
-# Output directory
-build/
-dist/
-
 # AsciiDoc temporary files
 *.tmp
 *.bak
