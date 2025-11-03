@@ -7,7 +7,6 @@
 *.xml
 
 # Output directory
-output/
 build/
 dist/
 
